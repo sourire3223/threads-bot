@@ -116,7 +116,7 @@ def capture_latest_post_screenshots(  # noqa: PLR0915
                 context = browser.new_context(
                     user_agent="Mozilla/5.0 (iPhone; CPU iPhone OS 15_0 like Mac OS X) "
                     "AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.0 Mobile/15E148 Safari/604.1",
-                    viewport={"width": 390, "height": 1688},  # height for long post
+                    viewport={"width": 390, "height": 3900},  # height for long post
                     device_scale_factor=3,
                     is_mobile=True,
                     has_touch=True,
